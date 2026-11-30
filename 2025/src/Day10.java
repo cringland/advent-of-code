@@ -56,7 +56,8 @@ public class Day10 implements Day<Number> {
 //                numPresses++;
 //            }
 //            return numPresses;
-        })
+            return 1;
+        });
         return null;
     }
 
