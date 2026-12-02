@@ -1,9 +1,13 @@
 import days.Day1
-import java.io.File
+import days.Day2
 
 fun main() {
-    val currentDay = 1
-    logDay(currentDay, { Day1(it) })
+    val currentDay = 2
+    val days = listOf<(Boolean) -> Day>(
+        { Day1(it)},
+        { Day2(it)}
+    )
+    logDay(currentDay, days[currentDay-1])
 }
 
 fun logDay(i: Int, dayCreator: (Boolean) -> Day) {
@@ -19,5 +23,5 @@ fun logDay(i: Int, dayCreator: (Boolean) -> Day) {
     println("\tFor real")
     println("\t\tProblem 1: ${day.problemOne()}")
     println("\t\tProblem 2: ${day.problemTwo()}")
-    println("\tSolved in ${System.currentTimeMillis() - start}ms")
+    println("\t\tSolved in ${System.currentTimeMillis() - start}ms")
 }
