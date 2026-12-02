@@ -1,11 +1,20 @@
-import days.Day1
-import days.Day2
+import days.*
 
 fun main() {
-    val currentDay = 2
+    val currentDay = 3
     val days = listOf<(Boolean) -> Day>(
         { Day1(it)},
-        { Day2(it)}
+        { Day2(it)},
+        { Day3(it)},
+        { Day4(it)},
+        { Day5(it)},
+        { Day6(it)},
+        { Day7(it)},
+        { Day8(it)},
+        { Day9(it)},
+        { Day10(it)},
+        { Day11(it)},
+        { Day12(it)}
     )
     logDay(currentDay, days[currentDay-1])
 }
