@@ -9,6 +9,7 @@ class Day2(isTest: Boolean) : Day(isTest) {
 
     fun List<Char>.repeatingIndexOf(currentIdx: Int, char: Char): Int {
         val idx = currentIdx % this.size
+        // Definitely able to do this with a maths instead of creating this silly list.
         val newList = this.subList(idx + 1, this.size) + this.subList(0, idx + 1)
         return newList.indexOf(char)
     }
