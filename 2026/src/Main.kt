@@ -1,7 +1,7 @@
 import days.*
 
 fun main() {
-    val currentDay = 3
+    val currentDay = 4
     val days = listOf<(Boolean) -> Day>(
         { Day1(it)},
         { Day2(it)},
