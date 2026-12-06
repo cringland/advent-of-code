@@ -1,5 +1,7 @@
 package util
 
+import kotlin.math.abs
+
 
 val diagPts = listOf(
     Point2(- 1, - 1),
@@ -28,6 +30,8 @@ data class Point2(val x: Int, val y: Int) : Comparable<Point2> {
         if (this.y < other.y) return -1
         return 0
     }
+
+    fun manhatDistance(other: Point2): Int = abs(this.x - other.x) + abs(this.y - other.y)
 }
 
 infix fun Int.by(that: Int): Point2 = Point2(this, that)
